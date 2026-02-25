@@ -21,6 +21,40 @@ A multi-language website template built with [Reflex](https://reflex.dev/) (Pyth
 | Blog    | `/en/blog`   | `/nl/blog`     |
 | Contact | `/en/contact`| `/nl/contact`  |
 
+## Creating a New Project from This Template
+
+1. **Copy the template** and rename the root folder:
+   ```bash
+   cp -r template-website my-website
+   cd my-website
+   ```
+
+2. **Rename the Python package** directory:
+   ```bash
+   mv template_website my_website
+   ```
+
+3. **Find and replace `template_website`** with `my_website` across all files (imports, `rxconfig.py` `app_name`, `pyproject.toml` `name`, etc.):
+   ```bash
+   # Preview what will change
+   grep -r "template_website" --include="*.py" --include="*.toml" -l
+   # Then replace in all files
+   find . -type f \( -name "*.py" -o -name "*.toml" \) -exec sed -i '' 's/template_website/my_website/g' {} +
+   ```
+
+4. **Replace branding** — search for `YourBrand` in `my_website/translations.py` and replace with your actual brand name.
+
+5. **Update visuals** — replace the logo SVG at `assets/images/shared/logo.svg` and adjust colors in `my_website/theme.py`.
+
+6. **Configure environment** — copy `.env.example` to `.env` and set `SITE_URL`, SMTP settings, etc.
+
+7. **Re-initialize git and install**:
+   ```bash
+   rm -rf .git && git init
+   uv sync
+   uv run reflex run
+   ```
+
 ## Quick Start
 
 ```bash
