@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1400" width="1920" height="1400">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="shineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridPattern" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="none"/>
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1400" fill="url(#heroGrad)"/>
+  <rect width="1920" height="1400" fill="url(#gridPattern)"/>
+  <rect width="1920" height="700" fill="url(#shineGrad)"/>
+  <circle cx="300" cy="350" r="200" fill="#ffffff" opacity="0.04"/>
+  <circle cx="1600" cy="1000" r="300" fill="#ffffff" opacity="0.03"/>
+  <circle cx="960" cy="700" r="150" fill="#ffffff" opacity="0.05"/>
+  <polygon points="1400,200 1500,400 1300,400" fill="#ffffff" opacity="0.04"/>
+  <polygon points="500,900 650,1100 350,1100" fill="#ffffff" opacity="0.03"/>
+  <rect x="100" y="600" width="120" height="120" rx="20" fill="#ffffff" opacity="0.03" transform="rotate(15 160 660)"/>
+  <rect x="1700" y="400" width="80" height="80" rx="12" fill="#ffffff" opacity="0.04" transform="rotate(-20 1740 440)"/>
+  <line x1="0" y1="1200" x2="1920" y2="1100" stroke="#ffffff" stroke-width="1" stroke-opacity="0.06"/>
+  <line x1="0" y1="1300" x2="1920" y2="1200" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.04"/>
+</svg>

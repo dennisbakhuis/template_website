@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="blogGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="blogGlow" cx="70%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="blogDots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1.5" fill="#ffffff" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#blogGrad)"/>
+  <rect width="1200" height="900" fill="url(#blogGlow)"/>
+  <rect width="1200" height="900" fill="url(#blogDots)"/>
+  <rect x="100" y="200" width="250" height="160" rx="8" fill="#ffffff" opacity="0.05"/>
+  <rect x="120" y="220" width="180" height="8" rx="4" fill="#ffffff" opacity="0.08"/>
+  <rect x="120" y="240" width="140" height="6" rx="3" fill="#ffffff" opacity="0.06"/>
+  <rect x="120" y="256" width="160" height="6" rx="3" fill="#ffffff" opacity="0.06"/>
+  <rect x="475" y="350" width="250" height="160" rx="8" fill="#ffffff" opacity="0.04"/>
+  <rect x="495" y="370" width="180" height="8" rx="4" fill="#ffffff" opacity="0.07"/>
+  <rect x="495" y="390" width="140" height="6" rx="3" fill="#ffffff" opacity="0.05"/>
+  <rect x="495" y="406" width="160" height="6" rx="3" fill="#ffffff" opacity="0.05"/>
+  <rect x="850" y="500" width="250" height="160" rx="8" fill="#ffffff" opacity="0.03"/>
+  <rect x="870" y="520" width="180" height="8" rx="4" fill="#ffffff" opacity="0.06"/>
+  <rect x="870" y="540" width="140" height="6" rx="3" fill="#ffffff" opacity="0.04"/>
+  <rect x="870" y="556" width="160" height="6" rx="3" fill="#ffffff" opacity="0.04"/>
+  <circle cx="150" cy="700" r="100" fill="#ffffff" opacity="0.025"/>
+  <circle cx="1050" cy="200" r="120" fill="#ffffff" opacity="0.03"/>
+</svg>
